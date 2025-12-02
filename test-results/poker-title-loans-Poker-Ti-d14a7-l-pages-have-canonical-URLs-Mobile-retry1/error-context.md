@@ -1,0 +1,299 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "PT Poker Title Loans" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e5]: PT
+        - generic [ref=e6]: Poker Title Loans
+      - generic [ref=e7]:
+        - link "📞 (800) 555-1234" [ref=e8] [cursor=pointer]:
+          - /url: tel:8005551234
+          - generic [ref=e9]: 📞
+          - generic [ref=e10]: (800) 555-1234
+        - link "Apply Now" [ref=e11] [cursor=pointer]:
+          - /url: /apply
+      - button "Toggle menu" [ref=e12] [cursor=pointer]
+  - main [ref=e16]:
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - heading "Get Cash Fast Using Your Car Title" [level=1] [ref=e20]
+        - paragraph [ref=e21]: Keep driving your car while getting the money you need. Licensed in Florida & California. Quick approval. No credit check required.
+        - generic [ref=e22]:
+          - link "Get Cash Today" [ref=e23] [cursor=pointer]:
+            - /url: /apply
+          - link "Call (800) 555-1234" [ref=e24] [cursor=pointer]:
+            - /url: tel:8005551234
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]: ✓
+            - generic [ref=e28]: State Licensed
+          - generic [ref=e29]:
+            - generic [ref=e30]: 🔒
+            - generic [ref=e31]: SSL Secure
+          - generic [ref=e32]:
+            - generic [ref=e33]: ⭐
+            - generic [ref=e34]: BBB Accredited
+          - generic [ref=e35]:
+            - generic [ref=e36]: 📞
+            - generic [ref=e37]: 24/7 Support
+      - img "Customer getting cash with car title loan" [ref=e39]
+    - generic [ref=e41]:
+      - generic [ref=e42]:
+        - heading "Get Your Cash in 3 Easy Steps" [level=2] [ref=e43]
+        - paragraph [ref=e44]: Our simple process gets you the money you need quickly and easily
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - generic [ref=e47]: "1"
+          - heading "Apply Online or Call" [level=3] [ref=e48]
+          - paragraph [ref=e49]: Fill out our simple application online or give us a call. Takes less than 5 minutes. No credit check required.
+        - generic [ref=e50]:
+          - generic [ref=e51]: "2"
+          - heading "Get Approved" [level=3] [ref=e52]
+          - paragraph [ref=e53]: We review your application and car title. Most approvals happen within 30 minutes. Keep driving your car!
+        - generic [ref=e54]:
+          - generic [ref=e55]: "3"
+          - heading "Receive Your Cash" [level=3] [ref=e56]
+          - paragraph [ref=e57]: Pick up your cash at our location or get it deposited directly. Same-day funding available.
+      - link "Start Your Application" [ref=e59] [cursor=pointer]:
+        - /url: /apply
+    - generic [ref=e61]:
+      - generic [ref=e62]:
+        - heading "Our Title Loan Services" [level=2] [ref=e63]
+        - paragraph [ref=e64]: Flexible loan options to meet your financial needs
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - generic [ref=e67]: 🚗
+          - heading "Auto Title Loans" [level=3] [ref=e68]
+          - paragraph [ref=e69]: Fast cash loans secured by your car title. Keep driving while you pay off the loan.
+          - link "Learn More →" [ref=e70] [cursor=pointer]:
+            - /url: /services/auto-title-loans
+        - generic [ref=e71]:
+          - generic [ref=e72]: 🚗
+          - heading "Motorcycle Title Loans" [level=3] [ref=e73]
+          - paragraph [ref=e74]: Cash loans using your motorcycle title as collateral. Quick approval in 30 minutes.
+          - link "Learn More →" [ref=e75] [cursor=pointer]:
+            - /url: /services/motorcycle-title-loans
+        - generic [ref=e76]:
+          - generic [ref=e77]: 🚗
+          - heading "Truck Title Loans" [level=3] [ref=e78]
+          - paragraph [ref=e79]: Specialized title loans for trucks. Access cash using your pickup or commercial truck title.
+          - link "Learn More →" [ref=e80] [cursor=pointer]:
+            - /url: /services/truck-title-loans
+        - generic [ref=e81]:
+          - generic [ref=e82]: 🚗
+          - heading "Title Loan Refinancing" [level=3] [ref=e83]
+          - paragraph [ref=e84]: Lower your existing title loan payments and interest rates. Switch to Poker Title Loans for better terms.
+          - link "Learn More →" [ref=e85] [cursor=pointer]:
+            - /url: /services/title-loan-refinancing
+      - link "View All Services" [ref=e87] [cursor=pointer]:
+        - /url: /services
+    - generic [ref=e89]:
+      - generic [ref=e90]:
+        - heading "Why Choose Poker Title Loans?" [level=2] [ref=e91]
+        - paragraph [ref=e92]: We are committed to providing fast, fair, and transparent lending
+      - generic [ref=e93]:
+        - generic [ref=e94]:
+          - generic [ref=e95]: ⚡
+          - heading "Fast Approval" [level=3] [ref=e96]
+          - paragraph [ref=e97]: Most applications approved within 30 minutes. Get your cash the same day you apply.
+        - generic [ref=e98]:
+          - generic [ref=e99]: 🚗
+          - heading "Keep Your Car" [level=3] [ref=e100]
+          - paragraph [ref=e101]: Drive your vehicle while you repay your loan. We hold the title, you keep the keys.
+        - generic [ref=e102]:
+          - generic [ref=e103]: ❌
+          - heading "No Credit Check" [level=3] [ref=e104]
+          - paragraph [ref=e105]: Bad credit or no credit? No problem. Your car's value is what matters most.
+        - generic [ref=e106]:
+          - generic [ref=e107]: 💰
+          - heading "Competitive Rates" [level=3] [ref=e108]
+          - paragraph [ref=e109]: We offer some of the best rates in Florida and California. Transparent pricing with no hidden fees.
+        - generic [ref=e110]:
+          - generic [ref=e111]: 📋
+          - heading "State Licensed" [level=3] [ref=e112]
+          - paragraph [ref=e113]: Fully licensed and regulated in Florida and California. Your protection is our priority.
+        - generic [ref=e114]:
+          - generic [ref=e115]: 🤝
+          - heading "Flexible Terms" [level=3] [ref=e116]
+          - paragraph [ref=e117]: Choose repayment terms that work for your budget. Early payoff with no penalties.
+    - generic [ref=e119]:
+      - generic [ref=e120]:
+        - heading "We Serve Florida & California" [level=2] [ref=e121]
+        - paragraph [ref=e122]: Find a Poker Title Loans location near you
+      - generic [ref=e123]:
+        - generic [ref=e124]:
+          - heading "🌴 Florida Locations" [level=3] [ref=e125]
+          - paragraph [ref=e126]: "Serving major cities across the Sunshine State:"
+          - list [ref=e127]:
+            - listitem [ref=e128]:
+              - text: 📍
+              - link "Bonita Springs" [ref=e129] [cursor=pointer]:
+                - /url: /locations/florida/bonita-springs
+            - listitem [ref=e130]:
+              - text: 📍
+              - link "Cape Coral" [ref=e131] [cursor=pointer]:
+                - /url: /locations/florida/cape-coral
+            - listitem [ref=e132]:
+              - text: 📍
+              - link "Jacksonville" [ref=e133] [cursor=pointer]:
+                - /url: /locations/florida/jacksonville
+            - listitem [ref=e134]:
+              - text: 📍
+              - link "Kissimmee" [ref=e135] [cursor=pointer]:
+                - /url: /locations/florida/kissimmee
+          - link "View All FL Locations" [ref=e136] [cursor=pointer]:
+            - /url: /locations/florida
+        - generic [ref=e137]:
+          - heading "☀ California Locations" [level=3] [ref=e138]
+          - paragraph [ref=e139]: "Serving major cities across the Golden State:"
+          - list [ref=e140]:
+            - listitem [ref=e141]:
+              - text: 📍
+              - link "Bakersfield" [ref=e142] [cursor=pointer]:
+                - /url: /locations/california/bakersfield
+            - listitem [ref=e143]:
+              - text: 📍
+              - link "Concord" [ref=e144] [cursor=pointer]:
+                - /url: /locations/california/concord
+            - listitem [ref=e145]:
+              - text: 📍
+              - link "Fresno" [ref=e146] [cursor=pointer]:
+                - /url: /locations/california/fresno
+            - listitem [ref=e147]:
+              - text: 📍
+              - link "Los Angeles" [ref=e148] [cursor=pointer]:
+                - /url: /locations/california/los-angeles
+          - link "View All CA Locations" [ref=e149] [cursor=pointer]:
+            - /url: /locations/california
+    - generic [ref=e151]:
+      - generic [ref=e152]:
+        - heading "What Our Customers Say" [level=2] [ref=e153]
+        - paragraph [ref=e154]: Real reviews from real customers across Florida and California
+      - generic [ref=e155]:
+        - generic [ref=e156]:
+          - text: "\""
+          - generic [ref=e157]: ★★★★★
+          - blockquote [ref=e158]: “I needed cash fast for an emergency and Poker Title Loans came through. The whole process took less than an hour and I got to keep driving my car. Highly recommend!”
+          - generic [ref=e159]:
+            - generic [ref=e160]: Sarah M.
+            - generic [ref=e161]: Miami, FL
+        - generic [ref=e162]:
+          - text: "\""
+          - generic [ref=e163]: ★★★★★
+          - blockquote [ref=e164]: “Great customer service and fair rates. They explained everything clearly and made the process easy to understand. No hidden fees or surprises.”
+          - generic [ref=e165]:
+            - generic [ref=e166]: James T.
+            - generic [ref=e167]: Los Angeles, CA
+        - generic [ref=e168]:
+          - text: "\""
+          - generic [ref=e169]: ★★★★★
+          - blockquote [ref=e170]: “I was worried about my bad credit but it was not an issue at all. Got approved quickly and the terms were very reasonable. Thank you Poker Title Loans!”
+          - generic [ref=e171]:
+            - generic [ref=e172]: Maria G.
+            - generic [ref=e173]: Orlando, FL
+    - generic [ref=e175]:
+      - generic [ref=e176]:
+        - heading "Frequently Asked Questions" [level=2] [ref=e177]
+        - paragraph [ref=e178]: Get answers to common questions about title loans
+      - generic [ref=e179]:
+        - generic [ref=e180]:
+          - generic [ref=e181] [cursor=pointer]: What is a title loan? +
+          - generic [ref=e182]: A title loan is a secured loan where you use your vehicle's title as collateral. You keep driving your car while we hold the title until the loan is paid off. It's a fast way to get cash when you need it.
+        - generic [ref=e183]:
+          - generic [ref=e184] [cursor=pointer]: How much can I borrow? +
+          - generic [ref=e185]: Loan amounts vary based on your vehicle's value, typically ranging from $2,500 to $50,000. We'll assess your car and provide you with the maximum amount you qualify for.
+        - generic [ref=e186]:
+          - generic [ref=e187] [cursor=pointer]: Can I still drive my car? +
+          - generic [ref=e188]: Yes! You keep full use of your vehicle during the loan period. We only hold the title as collateral - you keep the keys and continue driving.
+        - generic [ref=e189]:
+          - generic [ref=e190] [cursor=pointer]: What if I have bad credit? +
+          - generic [ref=e191]: No problem! We don't run traditional credit checks. Your vehicle's value is what matters most. Bad credit or no credit won't prevent you from getting approved.
+        - generic [ref=e192]:
+          - generic [ref=e193] [cursor=pointer]: How long does approval take? +
+          - generic [ref=e194]: Most applications are approved within 30 minutes. Once approved, you can receive your cash the same day - either by direct deposit or pickup at our location.
+        - generic [ref=e195]:
+          - generic [ref=e196] [cursor=pointer]: What do I need to apply? +
+          - generic [ref=e197]: "You'll need: (1) Your vehicle and clear title, (2) Valid government-issued ID, (3) Proof of income, and (4) Proof of residence. That's it!"
+    - generic [ref=e200]:
+      - heading "Ready to Get Your Cash?" [level=2] [ref=e201]
+      - paragraph [ref=e202]: Apply now and get approved in minutes. Keep driving your car while getting the money you need.
+      - generic [ref=e203]:
+        - link "Apply Now" [ref=e204] [cursor=pointer]:
+          - /url: /apply
+        - link "Call (800) 555-1234" [ref=e205] [cursor=pointer]:
+          - /url: tel:8005551234
+  - contentinfo [ref=e206]:
+    - generic [ref=e207]:
+      - generic [ref=e208]:
+        - heading "Poker Title Loans" [level=4] [ref=e209]
+        - paragraph [ref=e210]: Fast, fair, and transparent title loans in Florida and California. Licensed and regulated lender.
+        - paragraph [ref=e211]:
+          - strong [ref=e212]: "Call Us:"
+          - link "(800) 555-1234" [ref=e213] [cursor=pointer]:
+            - /url: tel:8005551234
+      - generic [ref=e214]:
+        - heading "Services" [level=4] [ref=e215]
+        - list [ref=e216]:
+          - listitem [ref=e217]:
+            - link "Auto Title Loans" [ref=e218] [cursor=pointer]:
+              - /url: /services/auto-title-loans
+          - listitem [ref=e219]:
+            - link "Truck Title Loans" [ref=e220] [cursor=pointer]:
+              - /url: /services/truck-title-loans
+          - listitem [ref=e221]:
+            - link "Motorcycle Title Loans" [ref=e222] [cursor=pointer]:
+              - /url: /services/motorcycle-title-loans
+          - listitem [ref=e223]:
+            - link "Title Loan Refinancing" [ref=e224] [cursor=pointer]:
+              - /url: /services/title-loan-refinancing
+          - listitem [ref=e225]:
+            - link "All Services" [ref=e226] [cursor=pointer]:
+              - /url: /services
+      - generic [ref=e227]:
+        - heading "Locations" [level=4] [ref=e228]
+        - list [ref=e229]:
+          - listitem [ref=e230]:
+            - link "Florida Locations" [ref=e231] [cursor=pointer]:
+              - /url: /locations/florida
+          - listitem [ref=e232]:
+            - link "California Locations" [ref=e233] [cursor=pointer]:
+              - /url: /locations/california
+          - listitem [ref=e234]:
+            - link "All Locations" [ref=e235] [cursor=pointer]:
+              - /url: /locations
+      - generic [ref=e236]:
+        - heading "Company" [level=4] [ref=e237]
+        - list [ref=e238]:
+          - listitem [ref=e239]:
+            - link "About Us" [ref=e240] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e241]:
+            - link "Contact" [ref=e242] [cursor=pointer]:
+              - /url: /contact
+          - listitem [ref=e243]:
+            - link "Apply Now" [ref=e244] [cursor=pointer]:
+              - /url: /apply
+    - generic [ref=e245]:
+      - paragraph [ref=e246]: © 2025 Poker Title Loans. All rights reserved.
+      - generic [ref=e247]:
+        - link "Privacy Policy" [ref=e248] [cursor=pointer]:
+          - /url: /privacy-policy
+        - link "Terms of Service" [ref=e249] [cursor=pointer]:
+          - /url: /terms-of-service
+    - generic [ref=e251]:
+      - paragraph [ref=e252]:
+        - strong [ref=e253]: "Important Disclosure:"
+        - text: Title loans are a high-cost loan product and should only be used for short-term financial needs. Borrowers should carefully consider their ability to repay before applying.
+      - paragraph [ref=e254]:
+        - strong [ref=e255]: "State Licensing:"
+        - text: Poker Title Loans is licensed to operate in Florida and California. License numbers available upon request. All loans subject to state regulations and lending laws.
+      - paragraph [ref=e256]:
+        - strong [ref=e257]: "APR Disclosure:"
+        - text: "Annual Percentage Rates (APR) vary by state and loan amount. Florida: 18-30% APR depending on loan amount. California: Up to 36% APR plus Federal Funds Rate for loans $2,500-$10,000. See your loan agreement for specific terms."
+  - button "Open Next.js Dev Tools" [ref=e263] [cursor=pointer]:
+    - img [ref=e264]
+  - alert [ref=e267]
+```

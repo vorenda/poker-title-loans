@@ -1,0 +1,224 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "PT Poker Title Loans" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e5]: PT
+        - generic [ref=e6]: Poker Title Loans
+      - generic [ref=e7]:
+        - link "📞 (800) 555-1234" [ref=e8] [cursor=pointer]:
+          - /url: tel:8005551234
+          - generic [ref=e9]: 📞
+          - generic [ref=e10]: (800) 555-1234
+        - link "Apply Now" [ref=e11] [cursor=pointer]:
+          - /url: /apply
+      - button "Toggle menu" [ref=e12] [cursor=pointer]
+  - main [ref=e16]:
+    - navigation "Breadcrumb" [ref=e18]:
+      - list [ref=e19]:
+        - listitem [ref=e20]:
+          - link "Home" [ref=e21] [cursor=pointer]:
+            - /url: /
+          - text: ">"
+        - listitem [ref=e22]:
+          - link "Services" [ref=e23] [cursor=pointer]:
+            - /url: /services
+          - text: ">"
+        - listitem [ref=e24]:
+          - generic [ref=e25]: Auto Title Loans
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - heading "Auto Title Loans" [level=1] [ref=e29]
+        - paragraph [ref=e30]: Fast cash loans secured by your car title. Keep driving while you pay off the loan.
+        - generic [ref=e31]:
+          - link "Apply Now" [ref=e32] [cursor=pointer]:
+            - /url: /apply
+          - link "Call (800) 555-1234" [ref=e33] [cursor=pointer]:
+            - /url: tel:8005551234
+      - img "Auto Title Loans" [ref=e35]
+    - generic [ref=e37]:
+      - heading "What Are Auto Title Loans?" [level=2] [ref=e38]
+      - paragraph [ref=e39]: Auto title loans are a quick and reliable way to get cash when you need it most. At Poker Title Loans, we provide same-day title loans on your vehicle with simple approval processes and flexible terms. Unlike traditional loans that rely heavily on credit scores, our auto title loans focus on your vehicle's value, allowing you to qualify quickly regardless of your credit history. You retain full use of your vehicle throughout the loan term, making it ideal for those who need transportation to work or manage daily responsibilities. Our competitive rates and transparent pricing ensure you know exactly what you're paying before you sign anything.
+    - generic [ref=e41]:
+      - heading "Benefits of Auto Title Loans" [level=2] [ref=e43]
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]: ✓
+          - heading "Same-day approval and funding" [level=3] [ref=e47]
+        - generic [ref=e48]:
+          - generic [ref=e49]: ✓
+          - heading "Keep driving your car while paying off the loan" [level=3] [ref=e50]
+        - generic [ref=e51]:
+          - generic [ref=e52]: ✓
+          - heading "No traditional credit check required" [level=3] [ref=e53]
+        - generic [ref=e54]:
+          - generic [ref=e55]: ✓
+          - heading "Quick qualification process - typically 30 minutes or less" [level=3] [ref=e56]
+        - generic [ref=e57]:
+          - generic [ref=e58]: ✓
+          - heading "Flexible payment terms tailored to your budget" [level=3] [ref=e59]
+        - generic [ref=e60]:
+          - generic [ref=e61]: ✓
+          - heading "Competitive interest rates based on vehicle value" [level=3] [ref=e62]
+        - generic [ref=e63]:
+          - generic [ref=e64]: ✓
+          - heading "Simple application process online or in-store" [level=3] [ref=e65]
+    - generic [ref=e67]:
+      - generic [ref=e68]:
+        - heading "How It Works" [level=2] [ref=e69]
+        - paragraph [ref=e70]: Get your auto title loans in 3 simple steps
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - generic [ref=e73]: "1"
+          - heading "Apply Online or Visit Our Store" [level=3] [ref=e74]
+          - paragraph [ref=e75]: Start your application in minutes with basic information about yourself and your vehicle. You can apply online for convenience or visit a Poker Title Loans location in your area.
+        - generic [ref=e76]:
+          - generic [ref=e77]: "2"
+          - heading "Vehicle Evaluation" [level=3] [ref=e78]
+          - paragraph [ref=e79]: We evaluate your vehicle's condition, make, model, and year to determine its value. This quick assessment takes only 15-20 minutes.
+        - generic [ref=e80]:
+          - generic [ref=e81]: "3"
+          - heading "Instant Approval Decision" [level=3] [ref=e82]
+          - paragraph [ref=e83]: Our experienced loan officers will provide you with an approval decision and loan terms. We explain everything clearly so you understand your obligations.
+        - generic [ref=e84]:
+          - generic [ref=e85]: "4"
+          - heading "Receive Your Cash" [level=3] [ref=e86]
+          - paragraph [ref=e87]: Upon approval, you'll receive your cash in as little as 30 minutes. We can arrange for direct deposit or provide cash in-store.
+        - generic [ref=e88]:
+          - generic [ref=e89]: "5"
+          - heading "Start Your Payment Plan" [level=3] [ref=e90]
+          - paragraph [ref=e91]: Make convenient monthly payments according to your loan agreement. You'll have online account access to manage payments anytime.
+    - generic [ref=e93]:
+      - heading "Requirements" [level=2] [ref=e94]
+      - paragraph [ref=e95]: "To qualify for auto title loans, you will need:"
+      - list [ref=e96]:
+        - listitem [ref=e97]: Clear vehicle title in your name
+        - listitem [ref=e98]: Valid government-issued ID
+        - listitem [ref=e99]: Proof of income
+        - listitem [ref=e100]: Proof of residence
+    - generic [ref=e102]:
+      - generic [ref=e103]:
+        - heading "Auto Title Loans FAQ" [level=2] [ref=e104]
+        - paragraph [ref=e105]: Common questions about auto title loans
+      - generic [ref=e106]:
+        - generic [ref=e107]:
+          - generic [ref=e108] [cursor=pointer]: How much can I borrow with an auto title loan? +
+          - generic [ref=e109]: The amount you can borrow typically ranges from $1,000 to $15,000, depending on your vehicle's value, condition, and your ability to repay. Most customers qualify for loans between $3,000 and $10,000.
+        - generic [ref=e110]:
+          - generic [ref=e111] [cursor=pointer]: Do I need good credit to qualify for an auto title loan? +
+          - generic [ref=e112]: No! One of the biggest advantages of title loans is that they don't rely on traditional credit scores. We welcome customers with bad credit, no credit, or past financial difficulties. Your vehicle's value is what matters most.
+        - generic [ref=e113]:
+          - generic [ref=e114] [cursor=pointer]: Can I still drive my car while repaying the loan? +
+          - generic [ref=e115]: Absolutely! Unlike other forms of collateral-based loans, you retain full use of your vehicle throughout the entire loan term. We simply place a lien on your title.
+        - generic [ref=e116]:
+          - generic [ref=e117] [cursor=pointer]: What documents do I need to apply? +
+          - generic [ref=e118]: You'll need a valid government-issued ID, proof of residence, proof of vehicle insurance, and your vehicle's title. That's it! We make the process as simple as possible.
+        - generic [ref=e119]:
+          - generic [ref=e120] [cursor=pointer]: What is your interest rate? +
+          - generic [ref=e121]: Our interest rates are competitive and based on your vehicle's value and loan amount. Rates vary by state and individual circumstances. Contact us for a free quote.
+        - generic [ref=e122]:
+          - generic [ref=e123] [cursor=pointer]: What if I have an existing auto title loan with another company? +
+          - generic [ref=e124]: We can help! Poker Title Loans specializes in loan payoffs and refinancing. We can often lower your rate and improve your terms. Contact our loan officers for details.
+    - generic [ref=e126]:
+      - generic [ref=e127]:
+        - heading "Related Services" [level=2] [ref=e128]
+        - paragraph [ref=e129]: You might also be interested in
+      - generic [ref=e130]:
+        - generic [ref=e131]:
+          - heading "Motorcycle Title Loans" [level=3] [ref=e132]
+          - paragraph [ref=e133]: Cash loans using your motorcycle title as collateral. Quick approval in 30 minutes.
+          - link "Learn More →" [ref=e134] [cursor=pointer]:
+            - /url: /services/motorcycle-title-loans
+        - generic [ref=e135]:
+          - heading "Truck Title Loans" [level=3] [ref=e136]
+          - paragraph [ref=e137]: Specialized title loans for trucks. Access cash using your pickup or commercial truck title.
+          - link "Learn More →" [ref=e138] [cursor=pointer]:
+            - /url: /services/truck-title-loans
+        - generic [ref=e139]:
+          - heading "Title Loan Refinancing" [level=3] [ref=e140]
+          - paragraph [ref=e141]: Lower your existing title loan payments and interest rates. Switch to Poker Title Loans for better terms.
+          - link "Learn More →" [ref=e142] [cursor=pointer]:
+            - /url: /services/title-loan-refinancing
+    - generic [ref=e145]:
+      - heading "Get Auto Title Loans Near You" [level=2] [ref=e146]
+      - paragraph [ref=e147]: Find a Poker Title Loans location in Florida or California
+      - generic [ref=e148]:
+        - link "Find Locations" [ref=e149] [cursor=pointer]:
+          - /url: /locations
+        - link "Apply Online" [ref=e150] [cursor=pointer]:
+          - /url: /apply
+  - contentinfo [ref=e151]:
+    - generic [ref=e152]:
+      - generic [ref=e153]:
+        - heading "Poker Title Loans" [level=4] [ref=e154]
+        - paragraph [ref=e155]: Fast, fair, and transparent title loans in Florida and California. Licensed and regulated lender.
+        - paragraph [ref=e156]:
+          - strong [ref=e157]: "Call Us:"
+          - link "(800) 555-1234" [ref=e158] [cursor=pointer]:
+            - /url: tel:8005551234
+      - generic [ref=e159]:
+        - heading "Services" [level=4] [ref=e160]
+        - list [ref=e161]:
+          - listitem [ref=e162]:
+            - link "Auto Title Loans" [ref=e163] [cursor=pointer]:
+              - /url: /services/auto-title-loans
+          - listitem [ref=e164]:
+            - link "Truck Title Loans" [ref=e165] [cursor=pointer]:
+              - /url: /services/truck-title-loans
+          - listitem [ref=e166]:
+            - link "Motorcycle Title Loans" [ref=e167] [cursor=pointer]:
+              - /url: /services/motorcycle-title-loans
+          - listitem [ref=e168]:
+            - link "Title Loan Refinancing" [ref=e169] [cursor=pointer]:
+              - /url: /services/title-loan-refinancing
+          - listitem [ref=e170]:
+            - link "All Services" [ref=e171] [cursor=pointer]:
+              - /url: /services
+      - generic [ref=e172]:
+        - heading "Locations" [level=4] [ref=e173]
+        - list [ref=e174]:
+          - listitem [ref=e175]:
+            - link "Florida Locations" [ref=e176] [cursor=pointer]:
+              - /url: /locations/florida
+          - listitem [ref=e177]:
+            - link "California Locations" [ref=e178] [cursor=pointer]:
+              - /url: /locations/california
+          - listitem [ref=e179]:
+            - link "All Locations" [ref=e180] [cursor=pointer]:
+              - /url: /locations
+      - generic [ref=e181]:
+        - heading "Company" [level=4] [ref=e182]
+        - list [ref=e183]:
+          - listitem [ref=e184]:
+            - link "About Us" [ref=e185] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e186]:
+            - link "Contact" [ref=e187] [cursor=pointer]:
+              - /url: /contact
+          - listitem [ref=e188]:
+            - link "Apply Now" [ref=e189] [cursor=pointer]:
+              - /url: /apply
+    - generic [ref=e190]:
+      - paragraph [ref=e191]: © 2025 Poker Title Loans. All rights reserved.
+      - generic [ref=e192]:
+        - link "Privacy Policy" [ref=e193] [cursor=pointer]:
+          - /url: /privacy-policy
+        - link "Terms of Service" [ref=e194] [cursor=pointer]:
+          - /url: /terms-of-service
+    - generic [ref=e196]:
+      - paragraph [ref=e197]:
+        - strong [ref=e198]: "Important Disclosure:"
+        - text: Title loans are a high-cost loan product and should only be used for short-term financial needs. Borrowers should carefully consider their ability to repay before applying.
+      - paragraph [ref=e199]:
+        - strong [ref=e200]: "State Licensing:"
+        - text: Poker Title Loans is licensed to operate in Florida and California. License numbers available upon request. All loans subject to state regulations and lending laws.
+      - paragraph [ref=e201]:
+        - strong [ref=e202]: "APR Disclosure:"
+        - text: "Annual Percentage Rates (APR) vary by state and loan amount. Florida: 18-30% APR depending on loan amount. California: Up to 36% APR plus Federal Funds Rate for loans $2,500-$10,000. See your loan agreement for specific terms."
+  - button "Open Next.js Dev Tools" [ref=e208] [cursor=pointer]:
+    - img [ref=e209]
+  - alert [ref=e212]
+```

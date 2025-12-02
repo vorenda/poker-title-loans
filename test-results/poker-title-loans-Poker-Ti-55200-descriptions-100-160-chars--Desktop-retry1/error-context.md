@@ -1,0 +1,325 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "PT Poker Title Loans" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e5]: PT
+        - generic [ref=e6]: Poker Title Loans
+      - navigation [ref=e7]:
+        - link "Services" [ref=e8] [cursor=pointer]:
+          - /url: /services
+        - link "Locations" [ref=e9] [cursor=pointer]:
+          - /url: /locations
+        - link "About" [ref=e10] [cursor=pointer]:
+          - /url: /about
+        - link "Contact" [ref=e11] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=e12]:
+        - link "📞 (800) 555-1234" [ref=e13] [cursor=pointer]:
+          - /url: tel:8005551234
+          - generic [ref=e14]: 📞
+          - generic [ref=e15]: (800) 555-1234
+        - link "Apply Now" [ref=e16] [cursor=pointer]:
+          - /url: /apply
+  - main [ref=e17]:
+    - navigation "Breadcrumb" [ref=e19]:
+      - list [ref=e20]:
+        - listitem [ref=e21]:
+          - link "Home" [ref=e22] [cursor=pointer]:
+            - /url: /
+          - text: ">"
+        - listitem [ref=e23]:
+          - link "Locations" [ref=e24] [cursor=pointer]:
+            - /url: /locations
+          - text: ">"
+        - listitem [ref=e25]:
+          - link "Florida" [ref=e26] [cursor=pointer]:
+            - /url: /locations/florida
+          - text: ">"
+        - listitem [ref=e27]:
+          - generic [ref=e28]: Miami
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - heading "Fast Title Loans in Miami, Florida" [level=1] [ref=e32]
+        - paragraph [ref=e33]: Get Cash in 30 Minutes - Keep Driving Your Car
+        - generic [ref=e34]:
+          - link "Apply Now for Miami Cash" [ref=e35] [cursor=pointer]:
+            - /url: /apply?location=miami-fl
+          - link "Call (305) 555-0101" [ref=e36] [cursor=pointer]:
+            - /url: tel:3055550101
+        - generic [ref=e37]:
+          - generic [ref=e38]:
+            - generic [ref=e39]: ✓
+            - generic [ref=e40]: FL Licensed
+          - generic [ref=e41]:
+            - generic [ref=e42]: 🔒
+            - generic [ref=e43]: SSL Secure
+          - generic [ref=e44]:
+            - generic [ref=e45]: ⏰
+            - generic [ref=e46]: 30-Min Approval
+          - generic [ref=e47]:
+            - generic [ref=e48]: 🚗
+            - generic [ref=e49]: Keep Your Car
+      - img "Poker Title Loans location in Miami, FL" [ref=e51]
+    - generic [ref=e54]:
+      - heading "📍 Proudly Serving Miami, FL" [level=3] [ref=e55]:
+        - generic [ref=e56]: 📍
+        - text: Proudly Serving Miami, FL
+      - paragraph [ref=e57]: We are conveniently located just off I-95 Exit 2A in downtown Miami, right across from Bayside Marketplace and within walking distance of the Vizcaya Museum. Take I-95 north or south to Exit 2A for immediate access to our downtown location. You'll find us near the American Airlines Arena and the iconic Wynwood Walls cultural district.
+      - paragraph [ref=e58]:
+        - strong [ref=e59]: Serving Miami-Dade County
+        - text: "including: Miami Beach, Hialeah, Coral Gables, Kendall, and surrounding areas."
+      - paragraph [ref=e60]:
+        - strong [ref=e61]: "Local Landmarks Near Us:"
+        - text: Bayside Marketplace, Vizcaya Museum, American Airlines Arena
+      - paragraph [ref=e62]:
+        - strong [ref=e63]: "Easy Access From:"
+        - text: I-95, I-195 (I-95 Exit 2A (Downtown))
+    - generic [ref=e65]:
+      - generic [ref=e66]:
+        - heading "Title Loan Services Available in Miami" [level=2] [ref=e67]
+        - paragraph [ref=e68]: "Whether you drive a sedan, SUV, truck, or motorcycle in Miami-Dade County, we have a title loan solution for you:"
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - heading "Auto Title Loans" [level=3] [ref=e71]
+          - paragraph [ref=e72]: Use your car or SUV as collateral for fast cash
+          - link "Auto Title Loans in Miami →" [ref=e73] [cursor=pointer]:
+            - /url: /services/auto-title-loans
+        - generic [ref=e74]:
+          - heading "Motorcycle Title Loans" [level=3] [ref=e75]
+          - paragraph [ref=e76]: Cash for Harley-Davidson and all motorcycle types
+          - link "Motorcycle Title Loans in Miami →" [ref=e77] [cursor=pointer]:
+            - /url: /services/motorcycle-title-loans
+        - generic [ref=e78]:
+          - heading "Truck Title Loans" [level=3] [ref=e79]
+          - paragraph [ref=e80]: Commercial and pickup truck financing
+          - link "Truck Title Loans in Miami →" [ref=e81] [cursor=pointer]:
+            - /url: /services/truck-title-loans
+        - generic [ref=e82]:
+          - heading "Title Loan Refinancing" [level=3] [ref=e83]
+          - paragraph [ref=e84]: Lower your existing title loan payments
+          - link "Refinance Your Title Loan →" [ref=e85] [cursor=pointer]:
+            - /url: /services/title-loan-refinancing
+    - generic [ref=e88]:
+      - heading "⚖ Understanding Title Loan Laws in Florida" [level=3] [ref=e89]:
+        - generic [ref=e90]: ⚖
+        - text: Understanding Title Loan Laws in Florida
+      - paragraph [ref=e91]: Florida residents benefit from specific consumer protections under the Florida Title Loan Act (Chapter 537). Residents of Miami are protected by comprehensive regulations that govern how lenders operate.
+      - list [ref=e92]:
+        - listitem [ref=e93]: Florida caps title loan interest rates at 30% APR for the first $2,000, 24% APR for amounts from $2,000-$3,000, and 18% APR for amounts over $3,000
+        - listitem [ref=e94]: All title loan lenders must be licensed by the Florida Office of Financial Regulation
+        - listitem [ref=e95]: You keep possession of your vehicle during the loan term - lenders only hold the title as security
+        - listitem [ref=e96]: You have the right to prepay your loan at any time without penalty
+        - listitem [ref=e97]: Lenders must give you 30 days after the maturity date before they can repossess your vehicle
+      - paragraph [ref=e98]:
+        - strong [ref=e99]: "Regulatory Body:"
+        - link "Florida Office of Financial Regulation (OFR)" [ref=e100] [cursor=pointer]:
+          - /url: https://flofr.gov
+      - paragraph [ref=e102]:
+        - strong [ref=e103]: "Important Notice:"
+        - text: This information is provided for general educational purposes only and may not reflect the most current legal developments. Title loan regulations can change. This information should not be considered legal or financial advice. Before taking out a title loan, carefully review all loan documents, verify the lender is licensed with the Florida Office of Financial Regulation, and consider consulting with a licensed attorney or financial advisor. For the most current and accurate information about Florida title loan regulations, contact the Florida Office of Financial Regulation at (850) 487-9687 or visit flofr.gov.
+    - generic [ref=e105]:
+      - generic [ref=e106]:
+        - heading "Get Your Title Loan in Miami" [level=2] [ref=e107]
+        - paragraph [ref=e108]: Our simple process works the same at all locations
+      - generic [ref=e109]:
+        - generic [ref=e110]:
+          - generic [ref=e111]: "1"
+          - heading "Apply Online or Visit Us" [level=3] [ref=e112]
+          - paragraph [ref=e113]: Fill out our quick application online or stop by our Miami location near Bayside Marketplace. Takes less than 5 minutes.
+        - generic [ref=e114]:
+          - generic [ref=e115]: "2"
+          - heading "Get Approved Fast" [level=3] [ref=e116]
+          - paragraph [ref=e117]: Most Miami residents get approved within 30 minutes. We will assess your vehicle's value and provide your loan amount.
+        - generic [ref=e118]:
+          - generic [ref=e119]: "3"
+          - heading "Drive Away With Cash" [level=3] [ref=e120]
+          - paragraph [ref=e121]: Get your cash the same day. Keep driving your car while you repay your loan. It is that simple!
+    - generic [ref=e123]:
+      - generic [ref=e124]:
+        - heading "What Miami Customers Say About Poker Title Loans" [level=2] [ref=e125]
+        - paragraph [ref=e126]: See what your neighbors are saying about Poker Title Loans
+      - generic [ref=e127]:
+        - generic [ref=e128]:
+          - text: "\""
+          - generic [ref=e129]: ★★★★★
+          - blockquote [ref=e130]: “Professional team at the downtown location. I got approved in 30 minutes and had cash the same day. Great service!”
+          - generic [ref=e131]:
+            - generic [ref=e132]: David M.
+            - generic [ref=e133]: Miami, FL
+        - generic [ref=e134]:
+          - text: "\""
+          - generic [ref=e135]: ★★★★★
+          - blockquote [ref=e136]: “Located conveniently near Bayside. The staff explained everything clearly and I understood exactly what I was signing up for.”
+          - generic [ref=e137]:
+            - generic [ref=e138]: Carmen R.
+            - generic [ref=e139]: Miami, FL
+        - generic [ref=e140]:
+          - text: "\""
+          - generic [ref=e141]: ★★★★☆
+          - blockquote [ref=e142]: “Fast approval process. The location is easy to find off I-95. Would recommend to anyone needing quick cash in Miami.”
+          - generic [ref=e143]:
+            - generic [ref=e144]: James P.
+            - generic [ref=e145]: Miami, FL
+    - generic [ref=e148]:
+      - heading "Contact Our Miami Location" [level=3] [ref=e149]
+      - generic [ref=e150]:
+        - generic [ref=e151]:
+          - generic [ref=e152]: Business Name
+          - generic [ref=e153]: Poker Title Loans - Miami
+        - generic [ref=e154]:
+          - generic [ref=e155]: Address
+          - generic [ref=e156]:
+            - text: 245 Biscayne Boulevard, Suite 300
+            - text: Miami, FL 33132
+        - generic [ref=e157]:
+          - generic [ref=e158]: Phone Number
+          - link "(305) 555-0101" [ref=e160] [cursor=pointer]:
+            - /url: tel:3055550101
+        - generic [ref=e161]:
+          - generic [ref=e162]: Business Hours
+          - generic [ref=e163]:
+            - text: "Mon-Fri: 9:00 AM - 6:00 PM"
+            - text: "Sat: 10:00 AM - 3:00 PM"
+            - text: "Sun: Closed"
+      - generic [ref=e164]:
+        - link "Apply Now" [ref=e165] [cursor=pointer]:
+          - /url: /apply
+        - link "Call (305) 555-0101" [ref=e166] [cursor=pointer]:
+          - /url: tel:3055550101
+    - generic [ref=e168]:
+      - generic [ref=e169]:
+        - heading "Also Serving Nearby Miami Communities" [level=2] [ref=e170]
+        - paragraph [ref=e171]: "Can't make it to our downtown Miami location? We also serve these neighboring cities:"
+      - generic [ref=e172]:
+        - link "Miami Beach 8 miles away" [ref=e173] [cursor=pointer]:
+          - /url: /locations/florida/miami-beach
+          - heading "Miami Beach" [level=4] [ref=e174]
+          - paragraph [ref=e175]: 8 miles away
+        - link "Hialeah 12 miles away" [ref=e176] [cursor=pointer]:
+          - /url: /locations/florida/hialeah
+          - heading "Hialeah" [level=4] [ref=e177]
+          - paragraph [ref=e178]: 12 miles away
+        - link "Coral Gables 6 miles away" [ref=e179] [cursor=pointer]:
+          - /url: /locations/florida/coral-gables
+          - heading "Coral Gables" [level=4] [ref=e180]
+          - paragraph [ref=e181]: 6 miles away
+        - link "Kendall 15 miles away" [ref=e182] [cursor=pointer]:
+          - /url: /locations/florida/kendall
+          - heading "Kendall" [level=4] [ref=e183]
+          - paragraph [ref=e184]: 15 miles away
+      - link "View All Florida Locations" [ref=e186] [cursor=pointer]:
+        - /url: /locations/florida
+    - generic [ref=e188]:
+      - generic [ref=e189]:
+        - heading "Title Loan FAQs for Miami" [level=2] [ref=e190]
+        - paragraph [ref=e191]: Common questions from Miami residents
+      - generic [ref=e192]:
+        - generic [ref=e193]:
+          - generic [ref=e194] [cursor=pointer]: Where is the Poker Title Loans location in Miami? +
+          - generic [ref=e195]: Our Miami branch is located at 245 Biscayne Boulevard, Suite 300, right across from Bayside Marketplace. We're just off I-95 Exit 2A in downtown Miami. Easy parking and convenient access.
+        - generic [ref=e196]:
+          - generic [ref=e197] [cursor=pointer]: What are the hours for the Miami location? +
+          - generic [ref=e198]: We're open Monday-Friday 9 AM to 6 PM, and Saturday 10 AM to 3 PM. We're closed on Sundays. Same-day approval is available during business hours.
+        - generic [ref=e199]:
+          - generic [ref=e200] [cursor=pointer]: Can I get a title loan the same day in Miami? +
+          - generic [ref=e201]: Yes! We typically approve applications within 30 minutes at our Miami location. You can have cash in your hand the same day you apply.
+        - generic [ref=e202]:
+          - generic [ref=e203] [cursor=pointer]: What documents do I need to bring to the Miami location? +
+          - generic [ref=e204]: Bring your vehicle title, valid government ID, proof of residence, and proof of vehicle insurance. We make the process as simple as possible.
+        - generic [ref=e205]:
+          - generic [ref=e206] [cursor=pointer]: Is there parking at the Miami downtown location? +
+          - generic [ref=e207]: Yes, there's convenient parking near our Biscayne Boulevard location. Street parking and nearby garages are available.
+        - generic [ref=e208]:
+          - generic [ref=e209] [cursor=pointer]: Do you accept motorcycles for title loans in Miami? +
+          - generic [ref=e210]: Absolutely! We accept all types of motorcycles, Harley-Davidsons, and other bikes. You'll get the same fast service and competitive rates.
+        - generic [ref=e211]:
+          - generic [ref=e212] [cursor=pointer]: Can I refinance my existing title loan in Miami? +
+          - generic [ref=e213]: Yes! If you have a title loan with another lender, we can often refinance it to lower your interest rate and monthly payments. Get a free quote at our Miami location.
+        - generic [ref=e214]:
+          - generic [ref=e215] [cursor=pointer]: What if I have bad credit? Can I still get a title loan in Miami? +
+          - generic [ref=e216]: Yes! We don't require a traditional credit check. Your vehicle's value is what matters. Bad credit, no credit, bankruptcy - we work with everyone.
+    - generic [ref=e219]:
+      - heading "Ready to Get Cash in Miami?" [level=2] [ref=e220]
+      - paragraph [ref=e221]: Visit our Bayside location or apply online right now
+      - generic [ref=e222]:
+        - link "Apply Now for Miami Cash" [ref=e223] [cursor=pointer]:
+          - /url: /apply?location=miami-fl
+        - link "Call (305) 555-0101" [ref=e224] [cursor=pointer]:
+          - /url: tel:+13055550101
+      - paragraph [ref=e225]: 245 Biscayne Boulevard, Suite 300, Miami, FL 33132
+  - contentinfo [ref=e226]:
+    - generic [ref=e227]:
+      - generic [ref=e228]:
+        - heading "Poker Title Loans" [level=4] [ref=e229]
+        - paragraph [ref=e230]: Fast, fair, and transparent title loans in Florida and California. Licensed and regulated lender.
+        - paragraph [ref=e231]:
+          - strong [ref=e232]: "Call Us:"
+          - link "(800) 555-1234" [ref=e233] [cursor=pointer]:
+            - /url: tel:8005551234
+      - generic [ref=e234]:
+        - heading "Services" [level=4] [ref=e235]
+        - list [ref=e236]:
+          - listitem [ref=e237]:
+            - link "Auto Title Loans" [ref=e238] [cursor=pointer]:
+              - /url: /services/auto-title-loans
+          - listitem [ref=e239]:
+            - link "Truck Title Loans" [ref=e240] [cursor=pointer]:
+              - /url: /services/truck-title-loans
+          - listitem [ref=e241]:
+            - link "Motorcycle Title Loans" [ref=e242] [cursor=pointer]:
+              - /url: /services/motorcycle-title-loans
+          - listitem [ref=e243]:
+            - link "Title Loan Refinancing" [ref=e244] [cursor=pointer]:
+              - /url: /services/title-loan-refinancing
+          - listitem [ref=e245]:
+            - link "All Services" [ref=e246] [cursor=pointer]:
+              - /url: /services
+      - generic [ref=e247]:
+        - heading "Locations" [level=4] [ref=e248]
+        - list [ref=e249]:
+          - listitem [ref=e250]:
+            - link "Florida Locations" [ref=e251] [cursor=pointer]:
+              - /url: /locations/florida
+          - listitem [ref=e252]:
+            - link "California Locations" [ref=e253] [cursor=pointer]:
+              - /url: /locations/california
+          - listitem [ref=e254]:
+            - link "All Locations" [ref=e255] [cursor=pointer]:
+              - /url: /locations
+      - generic [ref=e256]:
+        - heading "Company" [level=4] [ref=e257]
+        - list [ref=e258]:
+          - listitem [ref=e259]:
+            - link "About Us" [ref=e260] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e261]:
+            - link "Contact" [ref=e262] [cursor=pointer]:
+              - /url: /contact
+          - listitem [ref=e263]:
+            - link "Apply Now" [ref=e264] [cursor=pointer]:
+              - /url: /apply
+    - generic [ref=e265]:
+      - paragraph [ref=e266]: © 2025 Poker Title Loans. All rights reserved.
+      - generic [ref=e267]:
+        - link "Privacy Policy" [ref=e268] [cursor=pointer]:
+          - /url: /privacy-policy
+        - link "Terms of Service" [ref=e269] [cursor=pointer]:
+          - /url: /terms-of-service
+    - generic [ref=e271]:
+      - paragraph [ref=e272]:
+        - strong [ref=e273]: "Important Disclosure:"
+        - text: Title loans are a high-cost loan product and should only be used for short-term financial needs. Borrowers should carefully consider their ability to repay before applying.
+      - paragraph [ref=e274]:
+        - strong [ref=e275]: "State Licensing:"
+        - text: Poker Title Loans is licensed to operate in Florida and California. License numbers available upon request. All loans subject to state regulations and lending laws.
+      - paragraph [ref=e276]:
+        - strong [ref=e277]: "APR Disclosure:"
+        - text: "Annual Percentage Rates (APR) vary by state and loan amount. Florida: 18-30% APR depending on loan amount. California: Up to 36% APR plus Federal Funds Rate for loans $2,500-$10,000. See your loan agreement for specific terms."
+  - button "Open Next.js Dev Tools" [ref=e283] [cursor=pointer]:
+    - img [ref=e284]
+  - alert [ref=e287]
+```
